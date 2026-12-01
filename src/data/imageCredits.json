@@ -1,0 +1,494 @@
+{
+  "meta": {
+    "retrievedAt": "2026-11-30",
+    "source": "Wikimedia Commons / English Wikipedia lead images",
+    "licensePolicy": "Only CC0, public domain, CC BY and CC BY-SA, or OGL images are used. Attribution is recorded per image.",
+    "audit": {
+      "lastReviewed": "2026-11-30",
+      "policy": "Licensed editorial portraits only. Official Formula 1 and team media portraits are not used because no redistribution licence has been confirmed for this project.",
+      "verifiedCount": 1,
+      "conditionalCount": 20,
+      "statusLegend": {
+        "verified-2025": "Licence verified; 2025 season, correct team and race-suit headshot.",
+        "conditional": "Licence verified; season, team, attire or context differs from the 2025 benchmark — replacement pending licensed official portrait."
+      }
+    }
+  },
+  "credits": {
+    "max_verstappen": {
+      "driverId": "max_verstappen",
+      "file": "/drivers/max_verstappen.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg/960px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Steffen Prößdorf",
+      "copyrightOwner": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Steffen Prößdorf / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2024,
+      "teamAtCapture": "Red Bull Racing",
+      "context": {
+        "en": "2024 Dutch GP, race suit, looking off-camera",
+        "zh": "2024 荷兰大奖赛，比赛服，视线偏离"
+      },
+      "auditIssues": [
+        "season",
+        "context"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "norris": {
+      "driverId": "norris",
+      "file": "/drivers/norris.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_(cropped2).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg/960px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Original:  Steffen Prößdorf; Derivative work:  Mb2437",
+      "copyrightOwner": "Original:  Steffen Prößdorf; Derivative work:  Mb2437",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Original:  Steffen Prößdorf; Derivative work:  Mb2437 / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2024,
+      "teamAtCapture": "McLaren",
+      "context": {
+        "en": "2024 Dutch GP podium celebration",
+        "zh": "2024 荷兰大奖赛领奖台庆祝"
+      },
+      "auditIssues": [
+        "season",
+        "context"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "piastri": {
+      "driverId": "piastri",
+      "file": "/drivers/piastri.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Oscar_Piastri_(cropped)_(cropped).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29_%28cropped%29.jpg/960px-2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Liauzh",
+      "copyrightOwner": "Liauzh",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Photo: Liauzh / Wikimedia Commons / CC BY 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2026,
+      "teamAtCapture": "McLaren",
+      "context": {
+        "en": "2026 Chinese GP paddock",
+        "zh": "2026 中国大奖赛围场"
+      },
+      "auditIssues": [
+        "season"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "russell": {
+      "driverId": "russell",
+      "file": "/drivers/russell.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:KingsLeonSilverstne040724_(28_of_112)_(53838006028)_(cropped).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg/960px-KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Raph_PH",
+      "copyrightOwner": "Raph_PH",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Photo: Raph_PH / Wikimedia Commons / CC BY 2.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2024,
+      "teamAtCapture": "Mercedes",
+      "context": {
+        "en": "2024 Silverstone concert appearance, team wear",
+        "zh": "2024 银石演出活动，队服"
+      },
+      "auditIssues": [
+        "season",
+        "context"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "leclerc": {
+      "driverId": "leclerc",
+      "file": "/drivers/leclerc.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:Charles_Leclerc_at_the_2026_Cannes_Film_Festival_(cropped).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Charles_Leclerc_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg/960px-Charles_Leclerc_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Gabriel Hutchinson",
+      "copyrightOwner": "Gabriel Hutchinson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Gabriel Hutchinson / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2026,
+      "teamAtCapture": "—",
+      "context": {
+        "en": "2026 Cannes Film Festival, formal wear",
+        "zh": "2026 戛纳电影节，正装"
+      },
+      "auditIssues": [
+        "season",
+        "attire",
+        "context"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "hamilton": {
+      "driverId": "hamilton",
+      "file": "/drivers/hamilton.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_(54566928382)_(cropped).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/960px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Picture by Lauren Hurley / No 10 Downing Street",
+      "copyrightOwner": "Picture by Lauren Hurley / No 10 Downing Street",
+      "license": "OGL 3",
+      "licenseUrl": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
+      "attribution": "Photo: Picture by Lauren Hurley / No 10 Downing Street / Wikimedia Commons / OGL 3",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2025,
+      "teamAtCapture": "—",
+      "context": {
+        "en": "10 Downing Street youth roundtable, formal coat",
+        "zh": "唐宁街 10 号青年圆桌活动，正式大衣"
+      },
+      "auditIssues": [
+        "attire",
+        "context"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "antonelli": {
+      "driverId": "antonelli",
+      "file": "/drivers/antonelli.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_(cropped2).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg/960px-2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Steffen Prößdorf",
+      "copyrightOwner": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Steffen Prößdorf / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2026,
+      "teamAtCapture": "Mercedes",
+      "context": {
+        "en": "2026 Dutch GP, race suit",
+        "zh": "2026 荷兰大奖赛，比赛服"
+      },
+      "auditIssues": [
+        "season"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "albon": {
+      "driverId": "albon",
+      "file": "/drivers/albon.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8626)_(cropped).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8626%29_%28cropped%29.jpg/960px-Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8626%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yu Chu Chin",
+      "copyrightOwner": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yu Chu Chin / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2026,
+      "teamAtCapture": "Williams",
+      "context": {
+        "en": "2026 Australian GP Melbourne Walk, team wear",
+        "zh": "2026 澳大利亚大奖赛 Melbourne Walk，队服"
+      },
+      "auditIssues": [
+        "season"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "sainz": {
+      "driverId": "sainz",
+      "file": "/drivers/sainz.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:Carlos_Sainz_at_the_83rd_Venice_FILM_festival-9_(cropped).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Carlos_Sainz_at_the_83rd_Venice_FILM_festival-9_%28cropped%29.jpg/960px-Carlos_Sainz_at_the_83rd_Venice_FILM_festival-9_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "LucaFazPhoto",
+      "copyrightOwner": "LucaFazPhoto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: LucaFazPhoto / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2026,
+      "teamAtCapture": "—",
+      "context": {
+        "en": "2026 Venice Film Festival, formal wear",
+        "zh": "2026 威尼斯电影节，正装"
+      },
+      "auditIssues": [
+        "season",
+        "attire",
+        "context"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "alonso": {
+      "driverId": "alonso",
+      "file": "/drivers/alonso.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:Alonso-68_(24710447098).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Alonso-68_%2824710447098%29.jpg/960px-Alonso-68_%2824710447098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "United Autosports",
+      "copyrightOwner": "United Autosports",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attribution": "Photo: United Autosports / Wikimedia Commons / CC BY-SA 2.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2017,
+      "teamAtCapture": "United Autosports",
+      "context": {
+        "en": "2017 United Autosports appearance",
+        "zh": "2017 United Autosports 活动"
+      },
+      "auditIssues": [
+        "season",
+        "team",
+        "context"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "hulkenberg": {
+      "driverId": "hulkenberg",
+      "file": "/drivers/hulkenberg.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Hulkenberg_(40287128313).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2019_Formula_One_tests_Barcelona%2C_Hulkenberg_%2840287128313%29.jpg/960px-2019_Formula_One_tests_Barcelona%2C_Hulkenberg_%2840287128313%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Marc Alvarado",
+      "copyrightOwner": "Marc Alvarado",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attribution": "Photo: Marc Alvarado / Wikimedia Commons / CC BY-SA 2.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2019,
+      "teamAtCapture": "Renault",
+      "context": {
+        "en": "2019 Barcelona pre-season test",
+        "zh": "2019 巴塞罗那季前测试"
+      },
+      "auditIssues": [
+        "season",
+        "team"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "hadjar": {
+      "driverId": "hadjar",
+      "file": "/drivers/hadjar.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8753)_(cropped).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8753%29_%28cropped%29.jpg/960px-Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8753%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yu Chu Chin",
+      "copyrightOwner": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yu Chu Chin / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2026,
+      "teamAtCapture": "—",
+      "context": {
+        "en": "2026 Australian GP Melbourne Walk, team wear (team not labelled)",
+        "zh": "2026 澳大利亚大奖赛 Melbourne Walk，队服（未标注车队）"
+      },
+      "auditIssues": [
+        "season"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "bearman": {
+      "driverId": "bearman",
+      "file": "/drivers/bearman.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_(cropped).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_%28cropped%29.jpg/960px-2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Liauzh",
+      "copyrightOwner": "Liauzh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Liauzh / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2025,
+      "teamAtCapture": "Haas",
+      "context": {
+        "en": "2025 Japanese GP Thursday pit-lane walk, race suit",
+        "zh": "2025 日本大奖赛周四维修区，比赛服"
+      },
+      "auditIssues": [],
+      "verificationStatus": "verified-2025"
+    },
+    "lawson": {
+      "driverId": "lawson",
+      "file": "/drivers/lawson.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk,_Melbourne_(028A7795).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7795%29.jpg/960px-Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yu Chu Chin",
+      "copyrightOwner": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yu Chu Chin / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2026,
+      "teamAtCapture": "Red Bull",
+      "context": {
+        "en": "2026 Red Bull Fan Zone Melbourne, team wear",
+        "zh": "2026 Red Bull 墨尔本粉丝区，队服"
+      },
+      "auditIssues": [
+        "season",
+        "team"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "ocon": {
+      "driverId": "ocon",
+      "file": "/drivers/ocon.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:Esteban_Ocon_2024_Suzuka_(cropped).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Esteban_Ocon_2024_Suzuka_%28cropped%29.jpg/960px-Esteban_Ocon_2024_Suzuka_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Rrtb505050",
+      "copyrightOwner": "Rrtb505050",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Photo: Rrtb505050 / Wikimedia Commons / CC0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2024,
+      "teamAtCapture": "Alpine",
+      "context": {
+        "en": "2024 Japanese GP, Alpine team wear",
+        "zh": "2024 日本大奖赛，Alpine 队服"
+      },
+      "auditIssues": [
+        "season",
+        "team"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "stroll": {
+      "driverId": "stroll",
+      "file": "/drivers/stroll.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage_(cropped).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage_%28cropped%29.jpg/960px-2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Liauzh",
+      "copyrightOwner": "Liauzh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Liauzh / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2025,
+      "teamAtCapture": "Aston Martin",
+      "context": {
+        "en": "2025 Japanese GP Fanzone, team wear",
+        "zh": "2025 日本大奖赛粉丝区，队服"
+      },
+      "auditIssues": [
+        "attire"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "tsunoda": {
+      "driverId": "tsunoda",
+      "file": "/drivers/tsunoda.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8096).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Yuki_Tsunoda_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8096%29.jpg/960px-Yuki_Tsunoda_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8096%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yu Chu Chin",
+      "copyrightOwner": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yu Chu Chin / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2026,
+      "teamAtCapture": "—",
+      "context": {
+        "en": "2026 Australian GP Melbourne Walk, team wear (team not labelled)",
+        "zh": "2026 澳大利亚大奖赛 Melbourne Walk，队服（未标注车队）"
+      },
+      "auditIssues": [
+        "season"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "gasly": {
+      "driverId": "gasly",
+      "file": "/drivers/gasly.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:Pierre_Gasly_2017_Malaysia.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Pierre_Gasly_2017_Malaysia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Morio",
+      "copyrightOwner": "Morio",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Morio / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2017,
+      "teamAtCapture": "Toro Rosso",
+      "context": {
+        "en": "2017 Malaysian GP, Toro Rosso race suit",
+        "zh": "2017 马来西亚大奖赛，Toro Rosso 比赛服"
+      },
+      "auditIssues": [
+        "season",
+        "team"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "bortoleto": {
+      "driverId": "bortoleto",
+      "file": "/drivers/bortoleto.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8581)_cropped.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8581%29_cropped.jpg/960px-Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8581%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yu Chu Chin",
+      "copyrightOwner": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yu Chu Chin / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2026,
+      "teamAtCapture": "—",
+      "context": {
+        "en": "2026 Australian GP Melbourne Walk, team wear (team not labelled)",
+        "zh": "2026 澳大利亚大奖赛 Melbourne Walk，队服（未标注车队）"
+      },
+      "auditIssues": [
+        "season"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "colapinto": {
+      "driverId": "colapinto",
+      "file": "/drivers/colapinto.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8698)_cropped.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg/960px-Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yu Chu Chin",
+      "copyrightOwner": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yu Chu Chin / Wikimedia Commons / CC BY-SA 4.0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2026,
+      "teamAtCapture": "Alpine",
+      "context": {
+        "en": "2026 Australian GP Melbourne Walk, team wear",
+        "zh": "2026 澳大利亚大奖赛 Melbourne Walk，队服"
+      },
+      "auditIssues": [
+        "season"
+      ],
+      "verificationStatus": "conditional"
+    },
+    "doohan": {
+      "driverId": "doohan",
+      "file": "/drivers/doohan.jpg",
+      "originalSourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Doohan_2023.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Jack_Doohan_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Byxelized",
+      "copyrightOwner": "Byxelized",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Photo: Byxelized / Wikimedia Commons / CC0",
+      "retrievedAt": "2026-11-30",
+      "seasonAtCapture": 2023,
+      "teamAtCapture": "—",
+      "context": {
+        "en": "2023 portrait, before F1 debut",
+        "zh": "2023 年肖像，进入 F1 前"
+      },
+      "auditIssues": [
+        "season",
+        "team"
+      ],
+      "verificationStatus": "conditional"
+    }
+  }
+}

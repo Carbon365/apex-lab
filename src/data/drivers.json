@@ -1,0 +1,1136 @@
+{
+  "meta": {
+    "season": 2025,
+    "retrievedAt": "2026-11-30",
+    "count": 21
+  },
+  "drivers": {
+    "norris": {
+      "id": "norris",
+      "name": "Lando Norris",
+      "firstName": "Lando",
+      "lastName": "Norris",
+      "code": "NOR",
+      "number": 4,
+      "nationality": "British",
+      "countryCode": "GB",
+      "dateOfBirth": "1999-11-13",
+      "teamId": "mclaren",
+      "teamName": "McLaren",
+      "teamShortName": "McLaren",
+      "teamColor": "#FF8000",
+      "teamAccent": "#FFB25C",
+      "teamStints": [
+        {
+          "teamId": "mclaren",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "McLaren",
+          "color": "#FF8000"
+        }
+      ],
+      "portrait": "/drivers/norris.jpg",
+      "portraitCredit": "norris",
+      "standing": {
+        "season": 2025,
+        "position": 1,
+        "points": 423,
+        "wins": 7
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 7,
+        "podiums": 18,
+        "poles": 7,
+        "fastestLaps": 6,
+        "dnfs": 0,
+        "pointsFinishes": 21,
+        "bestFinish": 1,
+        "bestGrid": 1,
+        "bestQuali": 1,
+        "avgFinish": 4.25,
+        "avgGrid": 2.96,
+        "lapsCompleted": 1432
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "max_verstappen": {
+      "id": "max_verstappen",
+      "name": "Max Verstappen",
+      "firstName": "Max",
+      "lastName": "Verstappen",
+      "code": "VER",
+      "number": 1,
+      "nationality": "Dutch",
+      "countryCode": "NL",
+      "dateOfBirth": "1997-09-30",
+      "teamId": "red_bull",
+      "teamName": "Red Bull Racing",
+      "teamShortName": "Red Bull",
+      "teamColor": "#3671C6",
+      "teamAccent": "#7FA8EE",
+      "teamStints": [
+        {
+          "teamId": "red_bull",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Red Bull Racing",
+          "color": "#3671C6"
+        }
+      ],
+      "portrait": "/drivers/max_verstappen.jpg",
+      "portraitCredit": "max_verstappen",
+      "standing": {
+        "season": 2025,
+        "position": 2,
+        "points": 421,
+        "wins": 8
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 8,
+        "podiums": 15,
+        "poles": 8,
+        "fastestLaps": 3,
+        "dnfs": 0,
+        "pointsFinishes": 23,
+        "bestFinish": 1,
+        "bestGrid": 1,
+        "bestQuali": 1,
+        "avgFinish": 3.67,
+        "avgGrid": 3.58,
+        "lapsCompleted": 1374
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "piastri": {
+      "id": "piastri",
+      "name": "Oscar Piastri",
+      "firstName": "Oscar",
+      "lastName": "Piastri",
+      "code": "PIA",
+      "number": 81,
+      "nationality": "Australian",
+      "countryCode": "AU",
+      "dateOfBirth": "2001-04-06",
+      "teamId": "mclaren",
+      "teamName": "McLaren",
+      "teamShortName": "McLaren",
+      "teamColor": "#FF8000",
+      "teamAccent": "#FFB25C",
+      "teamStints": [
+        {
+          "teamId": "mclaren",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "McLaren",
+          "color": "#FF8000"
+        }
+      ],
+      "portrait": "/drivers/piastri.jpg",
+      "portraitCredit": "piastri",
+      "standing": {
+        "season": 2025,
+        "position": 3,
+        "points": 410,
+        "wins": 7
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 7,
+        "podiums": 16,
+        "poles": 6,
+        "fastestLaps": 6,
+        "dnfs": 0,
+        "pointsFinishes": 22,
+        "bestFinish": 1,
+        "bestGrid": 1,
+        "bestQuali": 1,
+        "avgFinish": 4.21,
+        "avgGrid": 3,
+        "lapsCompleted": 1393
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "russell": {
+      "id": "russell",
+      "name": "George Russell",
+      "firstName": "George",
+      "lastName": "Russell",
+      "code": "RUS",
+      "number": 63,
+      "nationality": "British",
+      "countryCode": "GB",
+      "dateOfBirth": "1998-02-15",
+      "teamId": "mercedes",
+      "teamName": "Mercedes",
+      "teamShortName": "Mercedes",
+      "teamColor": "#27F4D2",
+      "teamAccent": "#7CFBE7",
+      "teamStints": [
+        {
+          "teamId": "mercedes",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Mercedes",
+          "color": "#27F4D2"
+        }
+      ],
+      "portrait": "/drivers/russell.jpg",
+      "portraitCredit": "russell",
+      "standing": {
+        "season": 2025,
+        "position": 4,
+        "points": 319,
+        "wins": 2
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 2,
+        "podiums": 9,
+        "poles": 2,
+        "fastestLaps": 3,
+        "dnfs": 0,
+        "pointsFinishes": 23,
+        "bestFinish": 1,
+        "bestGrid": 1,
+        "bestQuali": 1,
+        "avgFinish": 4.54,
+        "avgGrid": 4.38,
+        "lapsCompleted": 1442
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "leclerc": {
+      "id": "leclerc",
+      "name": "Charles Leclerc",
+      "firstName": "Charles",
+      "lastName": "Leclerc",
+      "code": "LEC",
+      "number": 16,
+      "nationality": "Monegasque",
+      "countryCode": "MC",
+      "dateOfBirth": "1997-10-16",
+      "teamId": "ferrari",
+      "teamName": "Ferrari",
+      "teamShortName": "Ferrari",
+      "teamColor": "#E80020",
+      "teamAccent": "#FF6B7D",
+      "teamStints": [
+        {
+          "teamId": "ferrari",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Ferrari",
+          "color": "#E80020"
+        }
+      ],
+      "portrait": "/drivers/leclerc.jpg",
+      "portraitCredit": "leclerc",
+      "standing": {
+        "season": 2025,
+        "position": 5,
+        "points": 242,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 0,
+        "podiums": 7,
+        "poles": 1,
+        "fastestLaps": 1,
+        "dnfs": 0,
+        "pointsFinishes": 20,
+        "bestFinish": 2,
+        "bestGrid": 1,
+        "bestQuali": 1,
+        "avgFinish": 6.75,
+        "avgGrid": 5.42,
+        "lapsCompleted": 1302
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "hamilton": {
+      "id": "hamilton",
+      "name": "Lewis Hamilton",
+      "firstName": "Lewis",
+      "lastName": "Hamilton",
+      "code": "HAM",
+      "number": 44,
+      "nationality": "British",
+      "countryCode": "GB",
+      "dateOfBirth": "1985-01-07",
+      "teamId": "ferrari",
+      "teamName": "Ferrari",
+      "teamShortName": "Ferrari",
+      "teamColor": "#E80020",
+      "teamAccent": "#FF6B7D",
+      "teamStints": [
+        {
+          "teamId": "ferrari",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Ferrari",
+          "color": "#E80020"
+        }
+      ],
+      "portrait": "/drivers/hamilton.jpg",
+      "portraitCredit": "hamilton",
+      "standing": {
+        "season": 2025,
+        "position": 6,
+        "points": 156,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 1,
+        "dnfs": 0,
+        "pointsFinishes": 19,
+        "bestFinish": 4,
+        "bestGrid": 3,
+        "bestQuali": 3,
+        "avgFinish": 8.5,
+        "avgGrid": 9.38,
+        "lapsCompleted": 1303
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "antonelli": {
+      "id": "antonelli",
+      "name": "Kimi Antonelli",
+      "firstName": "Kimi",
+      "lastName": "Antonelli",
+      "code": "ANT",
+      "number": 12,
+      "nationality": "Italian",
+      "countryCode": "IT",
+      "dateOfBirth": "2006-08-25",
+      "teamId": "mercedes",
+      "teamName": "Mercedes",
+      "teamShortName": "Mercedes",
+      "teamColor": "#27F4D2",
+      "teamAccent": "#7CFBE7",
+      "teamStints": [
+        {
+          "teamId": "mercedes",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Mercedes",
+          "color": "#27F4D2"
+        }
+      ],
+      "portrait": "/drivers/antonelli.jpg",
+      "portraitCredit": "antonelli",
+      "standing": {
+        "season": 2025,
+        "position": 7,
+        "points": 150,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0,
+        "fastestLaps": 3,
+        "dnfs": 0,
+        "pointsFinishes": 14,
+        "bestFinish": 2,
+        "bestGrid": 2,
+        "bestQuali": 2,
+        "avgFinish": 9.83,
+        "avgGrid": 8.75,
+        "lapsCompleted": 1309
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "albon": {
+      "id": "albon",
+      "name": "Alex Albon",
+      "firstName": "Alex",
+      "lastName": "Albon",
+      "code": "ALB",
+      "number": 23,
+      "nationality": "Thai",
+      "countryCode": "TH",
+      "dateOfBirth": "1996-03-23",
+      "teamId": "williams",
+      "teamName": "Williams",
+      "teamShortName": "Williams",
+      "teamColor": "#64C4FF",
+      "teamAccent": "#A9E0FF",
+      "teamStints": [
+        {
+          "teamId": "williams",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Williams",
+          "color": "#64C4FF"
+        }
+      ],
+      "portrait": "/drivers/albon.jpg",
+      "portraitCredit": "albon",
+      "standing": {
+        "season": 2025,
+        "position": 8,
+        "points": 73,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 1,
+        "dnfs": 0,
+        "pointsFinishes": 11,
+        "bestFinish": 5,
+        "bestGrid": 5,
+        "bestQuali": 5,
+        "avgFinish": 11.04,
+        "avgGrid": 12.75,
+        "lapsCompleted": 1306
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "sainz": {
+      "id": "sainz",
+      "name": "Carlos Sainz",
+      "firstName": "Carlos",
+      "lastName": "Sainz",
+      "code": "SAI",
+      "number": 55,
+      "nationality": "Spanish",
+      "countryCode": "ES",
+      "dateOfBirth": "1994-09-01",
+      "teamId": "williams",
+      "teamName": "Williams",
+      "teamShortName": "Williams",
+      "teamColor": "#64C4FF",
+      "teamAccent": "#A9E0FF",
+      "teamStints": [
+        {
+          "teamId": "williams",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Williams",
+          "color": "#64C4FF"
+        }
+      ],
+      "portrait": "/drivers/sainz.jpg",
+      "portraitCredit": "sainz",
+      "standing": {
+        "season": 2025,
+        "position": 9,
+        "points": 64,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 23,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0,
+        "fastestLaps": 0,
+        "dnfs": 0,
+        "pointsFinishes": 10,
+        "bestFinish": 3,
+        "bestGrid": 2,
+        "bestQuali": 2,
+        "avgFinish": 12.17,
+        "avgGrid": 11.17,
+        "lapsCompleted": 1245
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "alonso": {
+      "id": "alonso",
+      "name": "Fernando Alonso",
+      "firstName": "Fernando",
+      "lastName": "Alonso",
+      "code": "ALO",
+      "number": 14,
+      "nationality": "Spanish",
+      "countryCode": "ES",
+      "dateOfBirth": "1981-07-29",
+      "teamId": "aston_martin",
+      "teamName": "Aston Martin",
+      "teamShortName": "Aston Martin",
+      "teamColor": "#229971",
+      "teamAccent": "#5AD9B0",
+      "teamStints": [
+        {
+          "teamId": "aston_martin",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Aston Martin",
+          "color": "#229971"
+        }
+      ],
+      "portrait": "/drivers/alonso.jpg",
+      "portraitCredit": "alonso",
+      "standing": {
+        "season": 2025,
+        "position": 10,
+        "points": 56,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "dnfs": 0,
+        "pointsFinishes": 10,
+        "bestFinish": 5,
+        "bestGrid": 5,
+        "bestQuali": 5,
+        "avgFinish": 11.88,
+        "avgGrid": 10.21,
+        "lapsCompleted": 1257
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "hulkenberg": {
+      "id": "hulkenberg",
+      "name": "Nico Hülkenberg",
+      "firstName": "Nico",
+      "lastName": "Hülkenberg",
+      "code": "HUL",
+      "number": 27,
+      "nationality": "German",
+      "countryCode": "DE",
+      "dateOfBirth": "1987-08-19",
+      "teamId": "sauber",
+      "teamName": "Kick Sauber",
+      "teamShortName": "Sauber",
+      "teamColor": "#52E252",
+      "teamAccent": "#9BFF9B",
+      "teamStints": [
+        {
+          "teamId": "sauber",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Kick Sauber",
+          "color": "#52E252"
+        }
+      ],
+      "portrait": "/drivers/hulkenberg.jpg",
+      "portraitCredit": "hulkenberg",
+      "standing": {
+        "season": 2025,
+        "position": 11,
+        "points": 51,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 23,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0,
+        "fastestLaps": 0,
+        "dnfs": 0,
+        "pointsFinishes": 9,
+        "bestFinish": 3,
+        "bestGrid": 10,
+        "bestQuali": 10,
+        "avgFinish": 12.79,
+        "avgGrid": 14.71,
+        "lapsCompleted": 1229
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "hadjar": {
+      "id": "hadjar",
+      "name": "Isack Hadjar",
+      "firstName": "Isack",
+      "lastName": "Hadjar",
+      "code": "HAD",
+      "number": 6,
+      "nationality": "French",
+      "countryCode": "FR",
+      "dateOfBirth": "2004-09-28",
+      "teamId": "rb",
+      "teamName": "Racing Bulls",
+      "teamShortName": "Racing Bulls",
+      "teamColor": "#6692FF",
+      "teamAccent": "#A8C0FF",
+      "teamStints": [
+        {
+          "teamId": "rb",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Racing Bulls",
+          "color": "#6692FF"
+        }
+      ],
+      "portrait": "/drivers/hadjar.jpg",
+      "portraitCredit": "hadjar",
+      "standing": {
+        "season": 2025,
+        "position": 12,
+        "points": 51,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0,
+        "fastestLaps": 0,
+        "dnfs": 0,
+        "pointsFinishes": 10,
+        "bestFinish": 3,
+        "bestGrid": 4,
+        "bestQuali": 4,
+        "avgFinish": 11.79,
+        "avgGrid": 9.79,
+        "lapsCompleted": 1342
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "bearman": {
+      "id": "bearman",
+      "name": "Oliver Bearman",
+      "firstName": "Oliver",
+      "lastName": "Bearman",
+      "code": "BEA",
+      "number": 87,
+      "nationality": "British",
+      "countryCode": "GB",
+      "dateOfBirth": "2005-05-08",
+      "teamId": "haas",
+      "teamName": "Haas",
+      "teamShortName": "Haas",
+      "teamColor": "#B6BABD",
+      "teamAccent": "#DDE0E2",
+      "teamStints": [
+        {
+          "teamId": "haas",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Haas",
+          "color": "#B6BABD"
+        }
+      ],
+      "portrait": "/drivers/bearman.jpg",
+      "portraitCredit": "bearman",
+      "standing": {
+        "season": 2025,
+        "position": 13,
+        "points": 41,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "dnfs": 0,
+        "pointsFinishes": 9,
+        "bestFinish": 4,
+        "bestGrid": 8,
+        "bestQuali": 8,
+        "avgFinish": 11.79,
+        "avgGrid": 14.21,
+        "lapsCompleted": 1372
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "lawson": {
+      "id": "lawson",
+      "name": "Liam Lawson",
+      "firstName": "Liam",
+      "lastName": "Lawson",
+      "code": "LAW",
+      "number": 30,
+      "nationality": "New Zealander",
+      "countryCode": "NZ",
+      "dateOfBirth": "2002-02-11",
+      "teamId": "rb",
+      "teamName": "Racing Bulls",
+      "teamShortName": "Racing Bulls",
+      "teamColor": "#6692FF",
+      "teamAccent": "#A8C0FF",
+      "teamStints": [
+        {
+          "teamId": "red_bull",
+          "fromRound": 1,
+          "toRound": 2,
+          "teamName": "Red Bull Racing",
+          "color": "#3671C6"
+        },
+        {
+          "teamId": "rb",
+          "fromRound": 3,
+          "toRound": 24,
+          "teamName": "Racing Bulls",
+          "color": "#6692FF"
+        }
+      ],
+      "portrait": "/drivers/lawson.jpg",
+      "portraitCredit": "lawson",
+      "standing": {
+        "season": 2025,
+        "position": 14,
+        "points": 38,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "dnfs": 0,
+        "pointsFinishes": 7,
+        "bestFinish": 5,
+        "bestGrid": 3,
+        "bestQuali": 3,
+        "avgFinish": 12.79,
+        "avgGrid": 12.33,
+        "lapsCompleted": 1273
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "ocon": {
+      "id": "ocon",
+      "name": "Esteban Ocon",
+      "firstName": "Esteban",
+      "lastName": "Ocon",
+      "code": "OCO",
+      "number": 31,
+      "nationality": "French",
+      "countryCode": "FR",
+      "dateOfBirth": "1996-09-17",
+      "teamId": "haas",
+      "teamName": "Haas",
+      "teamShortName": "Haas",
+      "teamColor": "#B6BABD",
+      "teamAccent": "#DDE0E2",
+      "teamStints": [
+        {
+          "teamId": "haas",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Haas",
+          "color": "#B6BABD"
+        }
+      ],
+      "portrait": "/drivers/ocon.jpg",
+      "portraitCredit": "ocon",
+      "standing": {
+        "season": 2025,
+        "position": 15,
+        "points": 38,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "dnfs": 0,
+        "pointsFinishes": 9,
+        "bestFinish": 5,
+        "bestGrid": 8,
+        "bestQuali": 8,
+        "avgFinish": 12.5,
+        "avgGrid": 15,
+        "lapsCompleted": 1401
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "stroll": {
+      "id": "stroll",
+      "name": "Lance Stroll",
+      "firstName": "Lance",
+      "lastName": "Stroll",
+      "code": "STR",
+      "number": 18,
+      "nationality": "Canadian",
+      "countryCode": "CA",
+      "dateOfBirth": "1998-10-29",
+      "teamId": "aston_martin",
+      "teamName": "Aston Martin",
+      "teamShortName": "Aston Martin",
+      "teamColor": "#229971",
+      "teamAccent": "#5AD9B0",
+      "teamStints": [
+        {
+          "teamId": "aston_martin",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Aston Martin",
+          "color": "#229971"
+        }
+      ],
+      "portrait": "/drivers/stroll.jpg",
+      "portraitCredit": "stroll",
+      "standing": {
+        "season": 2025,
+        "position": 16,
+        "points": 33,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 23,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "dnfs": 0,
+        "pointsFinishes": 6,
+        "bestFinish": 6,
+        "bestGrid": 6,
+        "bestQuali": 6,
+        "avgFinish": 13.7,
+        "avgGrid": 15.65,
+        "lapsCompleted": 1316
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "tsunoda": {
+      "id": "tsunoda",
+      "name": "Yuki Tsunoda",
+      "firstName": "Yuki",
+      "lastName": "Tsunoda",
+      "code": "TSU",
+      "number": 22,
+      "nationality": "Japanese",
+      "countryCode": "JP",
+      "dateOfBirth": "2000-05-11",
+      "teamId": "red_bull",
+      "teamName": "Red Bull Racing",
+      "teamShortName": "Red Bull",
+      "teamColor": "#3671C6",
+      "teamAccent": "#7FA8EE",
+      "teamStints": [
+        {
+          "teamId": "rb",
+          "fromRound": 1,
+          "toRound": 2,
+          "teamName": "Racing Bulls",
+          "color": "#6692FF"
+        },
+        {
+          "teamId": "red_bull",
+          "fromRound": 3,
+          "toRound": 24,
+          "teamName": "Red Bull Racing",
+          "color": "#3671C6"
+        }
+      ],
+      "portrait": "/drivers/tsunoda.jpg",
+      "portraitCredit": "tsunoda",
+      "standing": {
+        "season": 2025,
+        "position": 17,
+        "points": 33,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "dnfs": 0,
+        "pointsFinishes": 7,
+        "bestFinish": 6,
+        "bestGrid": 5,
+        "bestQuali": 5,
+        "avgFinish": 12.58,
+        "avgGrid": 12.75,
+        "lapsCompleted": 1386
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "gasly": {
+      "id": "gasly",
+      "name": "Pierre Gasly",
+      "firstName": "Pierre",
+      "lastName": "Gasly",
+      "code": "GAS",
+      "number": 10,
+      "nationality": "French",
+      "countryCode": "FR",
+      "dateOfBirth": "1996-02-07",
+      "teamId": "alpine",
+      "teamName": "Alpine",
+      "teamShortName": "Alpine",
+      "teamColor": "#0093CC",
+      "teamAccent": "#5FD0FF",
+      "teamStints": [
+        {
+          "teamId": "alpine",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Alpine",
+          "color": "#0093CC"
+        }
+      ],
+      "portrait": "/drivers/gasly.jpg",
+      "portraitCredit": "gasly",
+      "standing": {
+        "season": 2025,
+        "position": 18,
+        "points": 22,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "dnfs": 0,
+        "pointsFinishes": 5,
+        "bestFinish": 6,
+        "bestGrid": 4,
+        "bestQuali": 5,
+        "avgFinish": 14.58,
+        "avgGrid": 13.38,
+        "lapsCompleted": 1257
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "bortoleto": {
+      "id": "bortoleto",
+      "name": "Gabriel Bortoleto",
+      "firstName": "Gabriel",
+      "lastName": "Bortoleto",
+      "code": "BOR",
+      "number": 5,
+      "nationality": "Brazilian",
+      "countryCode": "BR",
+      "dateOfBirth": "2004-10-14",
+      "teamId": "sauber",
+      "teamName": "Kick Sauber",
+      "teamShortName": "Sauber",
+      "teamColor": "#52E252",
+      "teamAccent": "#9BFF9B",
+      "teamStints": [
+        {
+          "teamId": "sauber",
+          "fromRound": 1,
+          "toRound": 24,
+          "teamName": "Kick Sauber",
+          "color": "#52E252"
+        }
+      ],
+      "portrait": "/drivers/bortoleto.jpg",
+      "portraitCredit": "bortoleto",
+      "standing": {
+        "season": 2025,
+        "position": 19,
+        "points": 19,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "dnfs": 0,
+        "pointsFinishes": 5,
+        "bestFinish": 6,
+        "bestGrid": 7,
+        "bestQuali": 7,
+        "avgFinish": 14.25,
+        "avgGrid": 14.21,
+        "lapsCompleted": 1229
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "colapinto": {
+      "id": "colapinto",
+      "name": "Franco Colapinto",
+      "firstName": "Franco",
+      "lastName": "Colapinto",
+      "code": "COL",
+      "number": 43,
+      "nationality": "Argentine",
+      "countryCode": "AR",
+      "dateOfBirth": "2003-05-27",
+      "teamId": "alpine",
+      "teamName": "Alpine",
+      "teamShortName": "Alpine",
+      "teamColor": "#0093CC",
+      "teamAccent": "#5FD0FF",
+      "teamStints": [
+        {
+          "teamId": "alpine",
+          "fromRound": 7,
+          "toRound": 24,
+          "teamName": "Alpine",
+          "color": "#0093CC"
+        }
+      ],
+      "portrait": "/drivers/colapinto.jpg",
+      "portraitCredit": "colapinto",
+      "standing": {
+        "season": 2025,
+        "position": 20,
+        "points": 0,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "dnfs": 0,
+        "pointsFinishes": 0,
+        "bestFinish": 11,
+        "bestGrid": 10,
+        "bestQuali": 12,
+        "avgFinish": 16.06,
+        "avgGrid": 16.44,
+        "lapsCompleted": 1049
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    },
+    "doohan": {
+      "id": "doohan",
+      "name": "Jack Doohan",
+      "firstName": "Jack",
+      "lastName": "Doohan",
+      "code": "DOO",
+      "number": 7,
+      "nationality": "Australian",
+      "countryCode": "AU",
+      "dateOfBirth": "2003-01-20",
+      "teamId": "alpine",
+      "teamName": "Alpine",
+      "teamShortName": "Alpine",
+      "teamColor": "#0093CC",
+      "teamAccent": "#5FD0FF",
+      "teamStints": [
+        {
+          "teamId": "alpine",
+          "fromRound": 1,
+          "toRound": 6,
+          "teamName": "Alpine",
+          "color": "#0093CC"
+        }
+      ],
+      "portrait": "/drivers/doohan.jpg",
+      "portraitCredit": "doohan",
+      "standing": {
+        "season": 2025,
+        "position": 21,
+        "points": 0,
+        "wins": 0
+      },
+      "stats": {
+        "starts": 6,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "dnfs": 0,
+        "pointsFinishes": 0,
+        "bestFinish": 13,
+        "bestGrid": 11,
+        "bestQuali": 11,
+        "avgFinish": 16.33,
+        "avgGrid": 15.5,
+        "lapsCompleted": 215
+      },
+      "dataSourceIds": [
+        "jolpica-2025-results",
+        "jolpica-2025-qualifying",
+        "jolpica-2025-standings"
+      ]
+    }
+  }
+}

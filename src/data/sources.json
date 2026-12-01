@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "season": 2025,
+    "dataVersion": "2025.1",
+    "retrievedAt": "2026-11-30",
+    "brandingNote": "Team and driver names are used factually. Team colour values are approximate primitives compiled from public team branding. No Formula 1, FIA or team logos are included in this build, and no affiliation is implied.",
+    "disclaimer": "APEX LAB is an independent educational motorsport simulation project. It is not affiliated with, endorsed by, or sponsored by Formula 1, the FIA, or any Formula 1 team. All third-party data and media are subject to their respective licences and intellectual property rights."
+  },
+  "sources": [
+    {
+      "id": "jolpica-2025-results",
+      "name": "Jolpica F1 — 2025 race results",
+      "url": "https://api.jolpi.ca/ergast/f1/2025/results/",
+      "publisher": "Jolpica F1",
+      "license": "Jolpica F1 API software is Apache-2.0. API use is subject to the Jolpica Terms of Use; underlying championship data remains subject to Formula 1 and rights-holder terms. Factual results are used for non-commercial educational analysis.",
+      "usage": "Final 2025 race classification, grids, points, statuses, laps and fastest-lap ranks.",
+      "retrievedAt": "2026-11-30",
+      "nameZh": "Jolpica F1 — 2025 赛季比赛结果",
+      "usageZh": "2025 赛季最终比赛排名、发车位、积分、完赛状态、圈数与最快圈排名。",
+      "licenseZh": "Jolpica F1 API 软件为 Apache-2.0。API 使用受 Jolpica 使用条款约束；底层锦标赛数据仍受 Formula 1 与权利方条款约束。事实性结果仅用于非商业性教育分析。"
+    },
+    {
+      "id": "jolpica-2025-qualifying",
+      "name": "Jolpica F1 — 2025 qualifying results",
+      "url": "https://api.jolpi.ca/ergast/f1/2025/qualifying/",
+      "publisher": "Jolpica F1",
+      "license": "Jolpica F1 API software is Apache-2.0. API use is subject to the Jolpica Terms of Use; underlying championship data remains subject to Formula 1 and rights-holder terms.",
+      "usage": "Round-by-round qualifying positions and Q1/Q2/Q3 times.",
+      "retrievedAt": "2026-11-30",
+      "nameZh": "Jolpica F1 — 2025 赛季排位赛结果",
+      "usageZh": "逐站排位名次与 Q1/Q2/Q3 时间。",
+      "licenseZh": "Jolpica F1 API 软件为 Apache-2.0。API 使用受 Jolpica 使用条款约束；底层锦标赛数据仍受 Formula 1 与权利方条款约束。"
+    },
+    {
+      "id": "jolpica-2025-standings",
+      "name": "Jolpica F1 — 2025 driver standings",
+      "url": "https://api.jolpi.ca/ergast/f1/2025/driverstandings/",
+      "publisher": "Jolpica F1",
+      "license": "Jolpica F1 API software is Apache-2.0. API use is subject to the Jolpica Terms of Use; underlying championship data remains subject to Formula 1 and rights-holder terms.",
+      "usage": "Final 2025 driver championship positions, points and wins.",
+      "retrievedAt": "2026-11-30",
+      "nameZh": "Jolpica F1 — 2025 车手积分榜",
+      "usageZh": "2025 赛季车手最终名次、积分与分站胜场。",
+      "licenseZh": "Jolpica F1 API 软件为 Apache-2.0。API 使用受 Jolpica 使用条款约束；底层锦标赛数据仍受 Formula 1 与权利方条款约束。"
+    },
+    {
+      "id": "jolpica-2025-constructors",
+      "name": "Jolpica F1 — 2025 constructor standings",
+      "url": "https://api.jolpi.ca/ergast/f1/2025/constructorstandings/",
+      "publisher": "Jolpica F1",
+      "license": "Jolpica F1 API software is Apache-2.0. API use is subject to the Jolpica Terms of Use; underlying championship data remains subject to Formula 1 and rights-holder terms.",
+      "usage": "Final 2025 constructor positions, points and wins.",
+      "retrievedAt": "2026-11-30",
+      "nameZh": "Jolpica F1 — 2025 车队积分榜",
+      "usageZh": "2025 赛季车队最终名次、积分与分站胜场。",
+      "licenseZh": "Jolpica F1 API 软件为 Apache-2.0。API 使用受 Jolpica 使用条款约束；底层锦标赛数据仍受 Formula 1 与权利方条款约束。"
+    },
+    {
+      "id": "jolpica-2025-calendar",
+      "name": "Jolpica F1 — 2025 race calendar",
+      "url": "https://api.jolpi.ca/ergast/f1/2025/races/",
+      "publisher": "Jolpica F1",
+      "license": "Jolpica F1 API software is Apache-2.0. API use is subject to the Jolpica Terms of Use; underlying championship data remains subject to Formula 1 and rights-holder terms.",
+      "usage": "2025 round numbers, race names, dates and circuit identities.",
+      "retrievedAt": "2026-11-30",
+      "nameZh": "Jolpica F1 — 2025 赛历",
+      "usageZh": "2025 赛季分站轮次、比赛名称、日期与赛道标识。",
+      "licenseZh": "Jolpica F1 API 软件为 Apache-2.0。API 使用受 Jolpica 使用条款约束；底层锦标赛数据仍受 Formula 1 与权利方条款约束。"
+    },
+    {
+      "id": "openf1-2025-race-data",
+      "name": "OpenF1 — 2025 race session data",
+      "url": "https://openf1.org/",
+      "publisher": "OpenF1",
+      "license": "CC BY-NC-SA 4.0. OpenF1 is an independent, community-operated project for educational and non-commercial use. This project uses derived metrics only and does not redistribute the raw session data.",
+      "usage": "Lap times, stints, pit stops, positions, weather and race-control messages used to estimate driver ratings.",
+      "retrievedAt": "2026-11-30",
+      "nameZh": "OpenF1 — 2025 比赛会话数据",
+      "usageZh": "用于估计车手评级的圈速、阶段、进站、名次、天气与赛控消息。",
+      "licenseZh": "CC BY-NC-SA 4.0。OpenF1 是独立、社区运营的教育与非商业项目。本项目仅使用派生指标，不再分发原始会话数据。"
+    },
+    {
+      "id": "wikimedia-commons-portraits",
+      "name": "Wikimedia Commons — driver portraits",
+      "url": "https://commons.wikimedia.org/",
+      "publisher": "Wikimedia Commons contributors",
+      "license": "Per-file licences: CC BY 4.0, CC BY-SA 4.0, CC BY-SA 2.0, CC BY 2.0, CC0 and OGL 3. Attribution, author and licence are recorded for every image in imageCredits.json.",
+      "usage": "Licensed editorial portraits (CC BY, CC BY-SA, CC0, OGL), resized and cropped. These are not official F1 or team portraits; season/team/attire deviations are recorded per image in imageCredits.json.",
+      "retrievedAt": "2026-11-30",
+      "nameZh": "Wikimedia Commons — 车手肖像",
+      "usageZh": "授权编辑肖像（CC BY、CC BY-SA、CC0、OGL），经尺寸调整与裁切。并非 F1 官方或车队定妆照；赛季/车队/着装差异逐张记录于 imageCredits.json。",
+      "licenseZh": "逐文件许可：CC BY 4.0、CC BY-SA 4.0、CC BY-SA 2.0、CC BY 2.0、CC0 与 OGL 3。每张图片的作者、署名与许可均记录于 imageCredits.json。"
+    }
+  ],
+  "portraitAudit": {
+    "goal": "Same-season, correct-team, frontal race-suit head-and-shoulders portraits with uniform crop, clean background and documented licence.",
+    "goalZh": "同赛季、正确车队、正面比赛服头肩照，统一裁切与背景，并完整记录授权信息。",
+    "verifiedCount": 1,
+    "totalCount": 21,
+    "officialSources": [
+      {
+        "id": "f1-official",
+        "name": "Formula 1 — official driver pages",
+        "url": "https://www.formula1.com/en/drivers",
+        "owner": "Formula One World Championship Ltd",
+        "blocker": "Portraits are rights-managed for F1 channels. Public visibility or API/media access does not grant redistribution rights.",
+        "nameZh": "Formula 1 — 官方车手页面",
+        "ownerZh": "Formula One World Championship Ltd",
+        "blockerZh": "肖像权由 F1 官方渠道管理。公开可见或 API/媒体访问并不授予再分发权利。"
+      },
+      {
+        "id": "team-media",
+        "name": "Team media centres",
+        "url": "https://www.formula1.com/en/teams",
+        "owner": "Each team",
+        "blocker": "Press portals require accreditation and prohibit public redistribution; permission must be obtained per image, per team.",
+        "nameZh": "车队媒体中心",
+        "ownerZh": "各车队",
+        "blockerZh": "媒体门户需认证，且禁止公开再分发；须逐图、逐车队取得许可。"
+      },
+      {
+        "id": "fia-media",
+        "name": "FIA media gallery",
+        "url": "https://www.fia.com/",
+        "owner": "FIA",
+        "blocker": "Accredited media use only; no open licence for public display or redistribution.",
+        "nameZh": "FIA 媒体图库",
+        "ownerZh": "FIA",
+        "blockerZh": "仅限持证媒体使用；无公开展示或再分发的开放许可。"
+      },
+      {
+        "id": "openf1",
+        "name": "OpenF1",
+        "url": "https://openf1.org/",
+        "owner": "OpenF1 contributors",
+        "blocker": "Open session data only — no driver portrait imagery.",
+        "nameZh": "OpenF1",
+        "ownerZh": "OpenF1 贡献者",
+        "blockerZh": "仅有开放会话数据——不含车手肖像素材。"
+      }
+    ],
+    "nextSteps": "Obtain written permission or licensed files for the official portraits (season 2025, race suit), then replace the affected imageCredits entries and re-run the audit. Until then, licensed Commons editorial photos are used and every deviation is labelled.",
+    "nextStepsZh": "需取得官方定妆照的书面授权或授权文件（2025 赛季、比赛服），再替换对应 imageCredits 记录并重新审查。在此之前使用 Commons 授权编辑照片，并逐张标注差异。"
+  }
+}

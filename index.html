@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/apex-mark.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090B10" />
+    <meta
+      name="description"
+      content="WHAT IF? — APEX LAB。赛车科学与策略模拟器：调校赛车、读取数据、改变一个变量。"
+    />
+    <title>WHAT IF? — APEX LAB // 赛车科学与策略模拟器</title>
+    <script>
+      ;(() => {
+        try {
+          const raw = localStorage.getItem('apex-lab-settings-v1')
+          const saved = raw ? JSON.parse(raw) : null
+          const theme = saved && saved.state && saved.state.theme === 'light' ? 'light' : 'dark'
+          document.documentElement.dataset.theme = theme
+          document.documentElement.style.colorScheme = theme
+          const meta = document.querySelector('meta[name="theme-color"]')
+          if (meta) meta.setAttribute('content', theme === 'light' ? '#F3F1EC' : '#090B10')
+        } catch (_) {
+          document.documentElement.dataset.theme = 'dark'
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

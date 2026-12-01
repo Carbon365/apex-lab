@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "season": 2025,
+    "retrievedAt": "2026-11-30"
+  },
+  "teams": {
+    "mclaren": {
+      "id": "mclaren",
+      "name": "McLaren",
+      "shortName": "McLaren",
+      "color": "#FF8000",
+      "accent": "#FFB25C",
+      "country": "GB",
+      "season": 2025,
+      "drivers": [
+        "norris",
+        "piastri"
+      ],
+      "standing": {
+        "position": 1,
+        "points": 833,
+        "wins": 14
+      },
+      "dataSourceIds": [
+        "jolpica-2025-constructors"
+      ]
+    },
+    "mercedes": {
+      "id": "mercedes",
+      "name": "Mercedes",
+      "shortName": "Mercedes",
+      "color": "#27F4D2",
+      "accent": "#7CFBE7",
+      "country": "DE",
+      "season": 2025,
+      "drivers": [
+        "russell",
+        "antonelli"
+      ],
+      "standing": {
+        "position": 2,
+        "points": 469,
+        "wins": 2
+      },
+      "dataSourceIds": [
+        "jolpica-2025-constructors"
+      ]
+    },
+    "red_bull": {
+      "id": "red_bull",
+      "name": "Red Bull Racing",
+      "shortName": "Red Bull",
+      "color": "#3671C6",
+      "accent": "#7FA8EE",
+      "country": "AT",
+      "season": 2025,
+      "drivers": [
+        "max_verstappen",
+        "tsunoda"
+      ],
+      "standing": {
+        "position": 3,
+        "points": 451,
+        "wins": 8
+      },
+      "dataSourceIds": [
+        "jolpica-2025-constructors"
+      ]
+    },
+    "ferrari": {
+      "id": "ferrari",
+      "name": "Ferrari",
+      "shortName": "Ferrari",
+      "color": "#E80020",
+      "accent": "#FF6B7D",
+      "country": "IT",
+      "season": 2025,
+      "drivers": [
+        "leclerc",
+        "hamilton"
+      ],
+      "standing": {
+        "position": 4,
+        "points": 398,
+        "wins": 0
+      },
+      "dataSourceIds": [
+        "jolpica-2025-constructors"
+      ]
+    },
+    "williams": {
+      "id": "williams",
+      "name": "Williams",
+      "shortName": "Williams",
+      "color": "#64C4FF",
+      "accent": "#A9E0FF",
+      "country": "GB",
+      "season": 2025,
+      "drivers": [
+        "albon",
+        "sainz"
+      ],
+      "standing": {
+        "position": 5,
+        "points": 137,
+        "wins": 0
+      },
+      "dataSourceIds": [
+        "jolpica-2025-constructors"
+      ]
+    },
+    "rb": {
+      "id": "rb",
+      "name": "Racing Bulls",
+      "shortName": "Racing Bulls",
+      "color": "#6692FF",
+      "accent": "#A8C0FF",
+      "country": "IT",
+      "season": 2025,
+      "drivers": [
+        "hadjar",
+        "lawson"
+      ],
+      "standing": {
+        "position": 6,
+        "points": 92,
+        "wins": 0
+      },
+      "dataSourceIds": [
+        "jolpica-2025-constructors"
+      ]
+    },
+    "aston_martin": {
+      "id": "aston_martin",
+      "name": "Aston Martin",
+      "shortName": "Aston Martin",
+      "color": "#229971",
+      "accent": "#5AD9B0",
+      "country": "GB",
+      "season": 2025,
+      "drivers": [
+        "alonso",
+        "stroll"
+      ],
+      "standing": {
+        "position": 7,
+        "points": 89,
+        "wins": 0
+      },
+      "dataSourceIds": [
+        "jolpica-2025-constructors"
+      ]
+    },
+    "haas": {
+      "id": "haas",
+      "name": "Haas",
+      "shortName": "Haas",
+      "color": "#B6BABD",
+      "accent": "#DDE0E2",
+      "country": "US",
+      "season": 2025,
+      "drivers": [
+        "bearman",
+        "ocon"
+      ],
+      "standing": {
+        "position": 8,
+        "points": 79,
+        "wins": 0
+      },
+      "dataSourceIds": [
+        "jolpica-2025-constructors"
+      ]
+    },
+    "sauber": {
+      "id": "sauber",
+      "name": "Kick Sauber",
+      "shortName": "Sauber",
+      "color": "#52E252",
+      "accent": "#9BFF9B",
+      "country": "CH",
+      "season": 2025,
+      "drivers": [
+        "hulkenberg",
+        "bortoleto"
+      ],
+      "standing": {
+        "position": 9,
+        "points": 70,
+        "wins": 0
+      },
+      "dataSourceIds": [
+        "jolpica-2025-constructors"
+      ]
+    },
+    "alpine": {
+      "id": "alpine",
+      "name": "Alpine",
+      "shortName": "Alpine",
+      "color": "#0093CC",
+      "accent": "#5FD0FF",
+      "country": "FR",
+      "season": 2025,
+      "drivers": [
+        "gasly",
+        "colapinto",
+        "doohan"
+      ],
+      "standing": {
+        "position": 10,
+        "points": 22,
+        "wins": 0
+      },
+      "dataSourceIds": [
+        "jolpica-2025-constructors"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1546 @@
+{
+  "meta": {
+    "season": 2025,
+    "label": "APEX LAB — Estimated Driver Rating",
+    "retrievedAt": "2026-11-30",
+    "generatedAt": "2026-11-30T02:58:19.152Z",
+    "methodologyId": "apex-estimated-2025",
+    "sourceIds": [
+      "jolpica-2025-results",
+      "jolpica-2025-qualifying",
+      "openf1-2025-race-data"
+    ],
+    "disclaimer": "Ratings are APEX LAB estimates derived from public 2025 session data. They are not official F1 ratings.",
+    "methodology": {
+      "scale": "0–100, normalized across the 21 drivers who started a 2025 race. Higher is better.",
+      "qualifying": "Per-round best Q1/Q2/Q3 lap. Season metric = 70% median teammate gap + 30% field gap. Lower gap is better, then robust-normalized (median/MAD) to 0–100.",
+      "racePace": "Per-round median clean dry-race lap (lap 1, pit laps, SC/VSC, yellow-flag laps and laps >109% of race median removed). Season metric = 72% median teammate gap + 28% field gap.",
+      "consistency": "Within-race median absolute deviation of clean dry laps divided by race median. Averaged across dry races with at least 8 clean laps.",
+      "wetSkill": "Wet-race median clean-lap gap to the field best minus the driver’s dry-race field gap. A negative delta means the driver gained relative performance in the wet. Requires at least 8 wet laps per race.",
+      "tyreManagement": "Linear lap-time slope vs tyre age over dry stints (soft/medium/hard, at least 5 laps). The season score blends 70% teammate slope delta with 30% field slope, so car and fuel effects are partly controlled. Lower degradation is better.",
+      "overtaking": "Counted on-track position gains. Lap 1, pit windows, safety-car laps, multi-position jumps and retirement-related changes are excluded. The season score blends passes per race (45%) with passes per car ahead at the driver’s average grid position (55%), then robust-normalizes and shrinks small samples toward the mean.",
+      "normalization": "Robust z-score using median and median absolute deviation across drivers, mapped to 82 ± 7.5 per z-unit, clipped to 58–99. Small samples have low confidence.",
+      "limitations": [
+        "Car performance is controlled only through teammate comparison; car upgrades and team orders are not modelled.",
+        "Wet sample sizes are small (3 wet races in 2025) and wetSkill is low confidence.",
+        "Overtaking counts depend on position-feed resolution and cannot identify passes before the first timing update.",
+        "Tyres, fuel loads, engine modes and traffic are not fully controlled; degradation slopes are descriptive.",
+        "Ratings are stable snapshots, not a live official rating, and must not be presented as F1 data."
+      ]
+    },
+    "ratings": {
+      "norris": {
+        "driverId": "norris",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 87,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 92,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 84,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 86,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 82,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 88,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 86,
+          "racecraft": 84,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "aggressor",
+        "raw": {
+          "teammatePaceGapPct": -0.027751022355067545,
+          "fieldPaceGapPct": 0.1871890165500886,
+          "teammateQualiGapPct": -0.07604891560143724,
+          "fieldQualiGapPct": 0.1811237711423007,
+          "consistencyMadPct": 0.764102701860739,
+          "degradationSlopeSPerLap": -0.008164744278886018,
+          "teammateSlopeDeltaSPerLap": 0.0017015995625810393,
+          "wetGapPct": 0.0920677529921754,
+          "wetDeltaPct": -0.0951212635579132,
+          "overtakesPerRace": 1.2916666666666667,
+          "overtakeOpportunityRate": 0.6458333333333334
+        },
+        "samples": {
+          "dryRaces": 21,
+          "dryLaps": 1080,
+          "wetRaces": 1,
+          "wetLaps": 11,
+          "stints": 21,
+          "qualifying": 23,
+          "races": 24,
+          "overtakes": 31
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "max_verstappen": {
+        "driverId": "max_verstappen",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 96,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 99,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 86,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 82,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 83,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 89,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 88,
+          "racecraft": 86,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "aggressor",
+        "raw": {
+          "teammatePaceGapPct": -1.4206358161607044,
+          "fieldPaceGapPct": 0.3085165205830853,
+          "teammateQualiGapPct": -1.33401374994241,
+          "fieldQualiGapPct": 0.3817905800264503,
+          "consistencyMadPct": 0.745211421541957,
+          "degradationSlopeSPerLap": -0.003329217938257762,
+          "teammateSlopeDeltaSPerLap": -0.004964445185658929,
+          "wetGapPct": 1.0621069095184676,
+          "wetDeltaPct": 0.7535903889353823,
+          "overtakesPerRace": 1.391304347826087,
+          "overtakeOpportunityRate": 0.5392652510953825
+        },
+        "samples": {
+          "dryRaces": 20,
+          "dryLaps": 1020,
+          "wetRaces": 1,
+          "wetLaps": 10,
+          "stints": 20,
+          "qualifying": 23,
+          "races": 23,
+          "overtakes": 32
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "piastri": {
+        "driverId": "piastri",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 86,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 91,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 83,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 87,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 83,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 87,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 85,
+          "racecraft": 84,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "engineer",
+        "raw": {
+          "teammatePaceGapPct": 0.028918461283166663,
+          "fieldPaceGapPct": 0.20062330883376278,
+          "teammateQualiGapPct": 0.07767798901732857,
+          "fieldQualiGapPct": 0.25832003320438834,
+          "consistencyMadPct": 0.7714341836370062,
+          "degradationSlopeSPerLap": -0.007177712967159952,
+          "teammateSlopeDeltaSPerLap": -0.0017015995625810393,
+          "wetGapPct": 0,
+          "wetDeltaPct": -0.20062330883376278,
+          "overtakesPerRace": 0.9565217391304348,
+          "overtakeOpportunityRate": 0.4782608695652174
+        },
+        "samples": {
+          "dryRaces": 20,
+          "dryLaps": 1038,
+          "wetRaces": 1,
+          "wetLaps": 10,
+          "stints": 20,
+          "qualifying": 23,
+          "races": 23,
+          "overtakes": 22
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "russell": {
+        "driverId": "russell",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 91,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 93,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 82,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 84,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 76,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 89,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 86,
+          "racecraft": 82,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "aggressor",
+        "raw": {
+          "teammatePaceGapPct": -0.30721659372521964,
+          "fieldPaceGapPct": 0.8869488535094393,
+          "teammateQualiGapPct": -0.6890674257301166,
+          "fieldQualiGapPct": 0.5013202681238635,
+          "consistencyMadPct": 0.7805092391037716,
+          "degradationSlopeSPerLap": -0.0009704261889282003,
+          "teammateSlopeDeltaSPerLap": 0.014264880713649297,
+          "wetGapPct": 1.291167041962904,
+          "wetDeltaPct": 0.4042181884534647,
+          "overtakesPerRace": 1.5416666666666667,
+          "overtakeOpportunityRate": 0.4561143984220908
+        },
+        "samples": {
+          "dryRaces": 21,
+          "dryLaps": 1079,
+          "wetRaces": 1,
+          "wetLaps": 11,
+          "stints": 21,
+          "qualifying": 23,
+          "races": 24,
+          "overtakes": 37
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "leclerc": {
+        "driverId": "leclerc",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 89,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 99,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 82,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 80,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 86,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 89,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 86,
+          "racecraft": 86,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "aggressor",
+        "raw": {
+          "teammatePaceGapPct": -0.4962282557423592,
+          "fieldPaceGapPct": 0.5006464615123007,
+          "teammateQualiGapPct": -0.5271711480835943,
+          "fieldQualiGapPct": 0.6410550960579139,
+          "consistencyMadPct": 0.778032232497085,
+          "degradationSlopeSPerLap": -0.0060621366155117085,
+          "teammateSlopeDeltaSPerLap": -0.009304322126131685,
+          "wetGapPct": 1.7803463078612358,
+          "wetDeltaPct": 1.279699846348935,
+          "overtakesPerRace": 1.826086956521739,
+          "overtakeOpportunityRate": 0.4131418453669093
+        },
+        "samples": {
+          "dryRaces": 20,
+          "dryLaps": 1013,
+          "wetRaces": 1,
+          "wetLaps": 11,
+          "stints": 20,
+          "qualifying": 23,
+          "races": 23,
+          "overtakes": 42
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "hamilton": {
+        "driverId": "hamilton",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 79,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 77,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 79,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 80,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 75,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 88,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 84,
+          "racecraft": 80,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "aggressor",
+        "raw": {
+          "teammatePaceGapPct": 0.501336842977292,
+          "fieldPaceGapPct": 1.0673863306447384,
+          "teammateQualiGapPct": 0.5465591171637328,
+          "fieldQualiGapPct": 1.1941305069271728,
+          "consistencyMadPct": 0.8017612866769936,
+          "degradationSlopeSPerLap": 0.01327793177882172,
+          "teammateSlopeDeltaSPerLap": 0.009304322126131685,
+          "wetGapPct": 2.4292575789508497,
+          "wetDeltaPct": 1.3618712483061113,
+          "overtakesPerRace": 2.5,
+          "overtakeOpportunityRate": 0.29832935560859186
+        },
+        "samples": {
+          "dryRaces": 21,
+          "dryLaps": 1012,
+          "wetRaces": 1,
+          "wetLaps": 11,
+          "stints": 21,
+          "qualifying": 23,
+          "races": 24,
+          "overtakes": 60
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "antonelli": {
+        "driverId": "antonelli",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 78,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 80,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 73,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 85,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 89,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 86,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 81,
+          "racecraft": 83,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "strategist",
+        "raw": {
+          "teammatePaceGapPct": 0.3103503857473022,
+          "fieldPaceGapPct": 1.1682112445749848,
+          "teammateQualiGapPct": 0.7114855066922551,
+          "fieldQualiGapPct": 1.2172534974088867,
+          "consistencyMadPct": 0.8422832711876957,
+          "degradationSlopeSPerLap": -0.016690660510160552,
+          "teammateSlopeDeltaSPerLap": -0.014264880713649297,
+          "wetGapPct": 1.3011502922873674,
+          "wetDeltaPct": 0.13293904771238263,
+          "overtakesPerRace": 2.217391304347826,
+          "overtakeOpportunityRate": 0.2861150070126227
+        },
+        "samples": {
+          "dryRaces": 20,
+          "dryLaps": 1005,
+          "wetRaces": 1,
+          "wetLaps": 11,
+          "stints": 20,
+          "qualifying": 23,
+          "races": 23,
+          "overtakes": 51
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "albon": {
+        "driverId": "albon",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 77,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 82,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 66,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 82,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 91,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 87,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 79,
+          "racecraft": 82,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "strategist",
+        "raw": {
+          "teammatePaceGapPct": 0.028971830130158915,
+          "fieldPaceGapPct": 1.5859548664625487,
+          "teammateQualiGapPct": 0.576363317431421,
+          "fieldQualiGapPct": 1.7226187274097675,
+          "consistencyMadPct": 0.9072980008562416,
+          "degradationSlopeSPerLap": -0.016389451766251485,
+          "teammateSlopeDeltaSPerLap": -0.019403205298521436,
+          "wetGapPct": 2.4458963294916147,
+          "wetDeltaPct": 0.859941463029066,
+          "overtakesPerRace": 2.75,
+          "overtakeOpportunityRate": 0.23404255319148937
+        },
+        "samples": {
+          "dryRaces": 20,
+          "dryLaps": 955,
+          "wetRaces": 1,
+          "wetLaps": 11,
+          "stints": 20,
+          "qualifying": 22,
+          "races": 24,
+          "overtakes": 66
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "sainz": {
+        "driverId": "sainz",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 88,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 84,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 76,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 75,
+            "basis": "Insufficient 2025 wet running; neutral estimate used",
+            "confidence": "none",
+            "estimated": true
+          },
+          "tyreManagement": {
+            "value": 74,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 86,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 82,
+          "racecraft": 78,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "qualifier",
+        "raw": {
+          "teammatePaceGapPct": -0.05611577364134266,
+          "fieldPaceGapPct": 1.5670219381344075,
+          "teammateQualiGapPct": -0.5462190625200399,
+          "fieldQualiGapPct": 1.1454263466801007,
+          "consistencyMadPct": 0.8242522184515689,
+          "degradationSlopeSPerLap": 0.0014978849507803307,
+          "teammateSlopeDeltaSPerLap": 0.019403205298521436,
+          "wetGapPct": null,
+          "wetDeltaPct": null,
+          "overtakesPerRace": 2.5,
+          "overtakeOpportunityRate": 0.2458210422812193
+        },
+        "samples": {
+          "dryRaces": 19,
+          "dryLaps": 949,
+          "wetRaces": 0,
+          "wetLaps": 0,
+          "stints": 19,
+          "qualifying": 22,
+          "races": 22,
+          "overtakes": 55
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "alonso": {
+        "driverId": "alonso",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 89,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 87,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 88,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 82,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 98,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 84,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 86,
+          "racecraft": 91,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "strategist",
+        "raw": {
+          "teammatePaceGapPct": -0.28693076173692167,
+          "fieldPaceGapPct": 1.7268899945746288,
+          "teammateQualiGapPct": -0.7750990180055718,
+          "fieldQualiGapPct": 1.1518565822718576,
+          "consistencyMadPct": 0.7332174033399699,
+          "degradationSlopeSPerLap": -0.032022418193302565,
+          "teammateSlopeDeltaSPerLap": -0.03423548363397996,
+          "wetGapPct": 2.6361327106743104,
+          "wetDeltaPct": 0.9092427160996817,
+          "overtakesPerRace": 2.0833333333333335,
+          "overtakeOpportunityRate": 0.22620340209916756
+        },
+        "samples": {
+          "dryRaces": 20,
+          "dryLaps": 928,
+          "wetRaces": 1,
+          "wetLaps": 10,
+          "stints": 20,
+          "qualifying": 23,
+          "races": 24,
+          "overtakes": 50
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "hulkenberg": {
+        "driverId": "hulkenberg",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 82,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 82,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 92,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 79,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 81,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 86,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 88,
+          "racecraft": 86,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "metronome",
+        "raw": {
+          "teammatePaceGapPct": -0.13693311300228778,
+          "fieldPaceGapPct": 1.9986868540940979,
+          "teammateQualiGapPct": -0.09746348470002522,
+          "fieldQualiGapPct": 1.8246295231141587,
+          "consistencyMadPct": 0.7054955368843402,
+          "degradationSlopeSPerLap": 0.009562155752419862,
+          "teammateSlopeDeltaSPerLap": -0.004586108302916604,
+          "wetGapPct": 3.4042883606393515,
+          "wetDeltaPct": 1.4056015065452536,
+          "overtakesPerRace": 2.782608695652174,
+          "overtakeOpportunityRate": 0.2029619763422446
+        },
+        "samples": {
+          "dryRaces": 19,
+          "dryLaps": 939,
+          "wetRaces": 1,
+          "wetLaps": 11,
+          "stints": 19,
+          "qualifying": 23,
+          "races": 23,
+          "overtakes": 64
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "hadjar": {
+        "driverId": "hadjar",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 86,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 94,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 78,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 75,
+            "basis": "Insufficient 2025 wet running; neutral estimate used",
+            "confidence": "none",
+            "estimated": true
+          },
+          "tyreManagement": {
+            "value": 83,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 81,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 80,
+          "racecraft": 81,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "engineer",
+        "raw": {
+          "teammatePaceGapPct": -0.6528529066740048,
+          "fieldPaceGapPct": 1.6015487845143717,
+          "teammateQualiGapPct": -0.29243671658418185,
+          "fieldQualiGapPct": 1.048056760937999,
+          "consistencyMadPct": 0.8064784794185456,
+          "degradationSlopeSPerLap": -0.01916746659484176,
+          "teammateSlopeDeltaSPerLap": 0.002927149503251377,
+          "wetGapPct": null,
+          "wetDeltaPct": null,
+          "overtakesPerRace": 1.7391304347826086,
+          "overtakeOpportunityRate": 0.19785329178414207
+        },
+        "samples": {
+          "dryRaces": 21,
+          "dryLaps": 1085,
+          "wetRaces": 0,
+          "wetLaps": 0,
+          "stints": 21,
+          "qualifying": 22,
+          "races": 23,
+          "overtakes": 40
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "bearman": {
+        "driverId": "bearman",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 83,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 82,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 82,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 75,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 80,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 85,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 84,
+          "racecraft": 82,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "engineer",
+        "raw": {
+          "teammatePaceGapPct": -0.07299577047186201,
+          "fieldPaceGapPct": 1.7957611808564766,
+          "teammateQualiGapPct": -0.2026246701001372,
+          "fieldQualiGapPct": 1.6441668699716587,
+          "consistencyMadPct": 0.7773980597968861,
+          "degradationSlopeSPerLap": -0.0012373558618811909,
+          "teammateSlopeDeltaSPerLap": 0.0022826779482093733,
+          "wetGapPct": 4.10477975840533,
+          "wetDeltaPct": 2.3090185775488536,
+          "overtakesPerRace": 2.5833333333333335,
+          "overtakeOpportunityRate": 0.19555892001009337
+        },
+        "samples": {
+          "dryRaces": 20,
+          "dryLaps": 1020,
+          "wetRaces": 1,
+          "wetLaps": 10,
+          "stints": 20,
+          "qualifying": 22,
+          "races": 24,
+          "overtakes": 62
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "lawson": {
+        "driverId": "lawson",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 79,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 76,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 83,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 77,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 87,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 77,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 79,
+          "racecraft": 83,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "engineer",
+        "raw": {
+          "teammatePaceGapPct": 0.26044003713834074,
+          "fieldPaceGapPct": 1.8256805023460376,
+          "teammateQualiGapPct": 0.48272451778191955,
+          "fieldQualiGapPct": 1.4553047355765398,
+          "consistencyMadPct": 0.7723455946059359,
+          "degradationSlopeSPerLap": -0.025462285863871552,
+          "teammateSlopeDeltaSPerLap": -0.004386732716691199,
+          "wetGapPct": 3.7143237457154976,
+          "wetDeltaPct": 1.88864324336946,
+          "overtakesPerRace": 1.3478260869565217,
+          "overtakeOpportunityRate": 0.11896081967842204
+        },
+        "samples": {
+          "dryRaces": 19,
+          "dryLaps": 979,
+          "wetRaces": 1,
+          "wetLaps": 10,
+          "stints": 19,
+          "qualifying": 23,
+          "races": 23,
+          "overtakes": 31
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "ocon": {
+        "driverId": "ocon",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 79,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 81,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 93,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 76,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 83,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 80,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 85,
+          "racecraft": 85,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "metronome",
+        "raw": {
+          "teammatePaceGapPct": -0.026533090259519977,
+          "fieldPaceGapPct": 1.859025151659443,
+          "teammateQualiGapPct": 0.20723977989131853,
+          "fieldQualiGapPct": 1.8955845591317846,
+          "consistencyMadPct": 0.6983498679229692,
+          "degradationSlopeSPerLap": -0.005033633350977921,
+          "teammateSlopeDeltaSPerLap": -0.0022826779482093733,
+          "wetGapPct": 3.9400561280518165,
+          "wetDeltaPct": 2.0810309763923733,
+          "overtakesPerRace": 1.8333333333333333,
+          "overtakeOpportunityRate": 0.13095238095238096
+        },
+        "samples": {
+          "dryRaces": 21,
+          "dryLaps": 1065,
+          "wetRaces": 1,
+          "wetLaps": 9,
+          "stints": 21,
+          "qualifying": 22,
+          "races": 24,
+          "overtakes": 44
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "stroll": {
+        "driverId": "stroll",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 75,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 76,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 76,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 83,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 69,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 81,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 79,
+          "racecraft": 75,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "engineer",
+        "raw": {
+          "teammatePaceGapPct": 0.2043044082622394,
+          "fieldPaceGapPct": 1.9846104205936776,
+          "teammateQualiGapPct": 0.787512404169127,
+          "fieldQualiGapPct": 1.9547616298172803,
+          "consistencyMadPct": 0.8194097379194237,
+          "degradationSlopeSPerLap": -0.0030013552707710734,
+          "teammateSlopeDeltaSPerLap": 0.03423548363397996,
+          "wetGapPct": 2.6943683375669547,
+          "wetDeltaPct": 0.7097579169732771,
+          "overtakesPerRace": 2.0454545454545454,
+          "overtakeOpportunityRate": 0.13962147067949116
+        },
+        "samples": {
+          "dryRaces": 19,
+          "dryLaps": 976,
+          "wetRaces": 1,
+          "wetLaps": 11,
+          "stints": 19,
+          "qualifying": 21,
+          "races": 22,
+          "overtakes": 45
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "tsunoda": {
+        "driverId": "tsunoda",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 73,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 65,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 78,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 83,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 77,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 80,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 79,
+          "racecraft": 78,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "qualifier",
+        "raw": {
+          "teammatePaceGapPct": 1.4224968500955044,
+          "fieldPaceGapPct": 1.7949654467173946,
+          "teammateQualiGapPct": 1.1856003482535258,
+          "fieldQualiGapPct": 1.6415889133886898,
+          "consistencyMadPct": 0.8059264466465201,
+          "degradationSlopeSPerLap": 0.007331971993086853,
+          "teammateSlopeDeltaSPerLap": 0.0064240283990987515,
+          "wetGapPct": 2.3599294516976954,
+          "wetDeltaPct": 0.5649640049803009,
+          "overtakesPerRace": 1.7391304347826086,
+          "overtakeOpportunityRate": 0.14801110083256244
+        },
+        "samples": {
+          "dryRaces": 20,
+          "dryLaps": 1030,
+          "wetRaces": 1,
+          "wetLaps": 10,
+          "stints": 20,
+          "qualifying": 22,
+          "races": 23,
+          "overtakes": 40
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "gasly": {
+        "driverId": "gasly",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 87,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 81,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 91,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 83,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 71,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 78,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 83,
+          "racecraft": 79,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "qualifier",
+        "raw": {
+          "teammatePaceGapPct": -0.05256320713708148,
+          "fieldPaceGapPct": 1.919472850078272,
+          "teammateQualiGapPct": -0.5982771473662478,
+          "fieldQualiGapPct": 1.5185932562735887,
+          "consistencyMadPct": 0.7115869825843759,
+          "degradationSlopeSPerLap": 0.018912274080215022,
+          "teammateSlopeDeltaSPerLap": 0.019323163463627373,
+          "wetGapPct": 2.490820955951678,
+          "wetDeltaPct": 0.571348105873406,
+          "overtakesPerRace": 1.4782608695652173,
+          "overtakeOpportunityRate": 0.11940717847861206
+        },
+        "samples": {
+          "dryRaces": 19,
+          "dryLaps": 968,
+          "wetRaces": 1,
+          "wetLaps": 10,
+          "stints": 19,
+          "qualifying": 23,
+          "races": 23,
+          "overtakes": 34
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "bortoleto": {
+        "driverId": "bortoleto",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 80,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 79,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 76,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 79,
+            "basis": "Estimated from wet-race pace change relative to dry baseline",
+            "confidence": "none",
+            "estimated": false
+          },
+          "tyreManagement": {
+            "value": 78,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 79,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 78,
+          "racecraft": 78,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "engineer",
+        "raw": {
+          "teammatePaceGapPct": -0.01953159640224075,
+          "fieldPaceGapPct": 2.1357818615385553,
+          "teammateQualiGapPct": 0.10577144379445266,
+          "fieldQualiGapPct": 1.9873212573968224,
+          "consistencyMadPct": 0.8247542223195177,
+          "degradationSlopeSPerLap": 0.011176143547733365,
+          "teammateSlopeDeltaSPerLap": 0.004586108302916604,
+          "wetGapPct": 3.5362891149293807,
+          "wetDeltaPct": 1.4005072533908254,
+          "overtakesPerRace": 1.6666666666666667,
+          "overtakeOpportunityRate": 0.12616704516780217
+        },
+        "samples": {
+          "dryRaces": 18,
+          "dryLaps": 955,
+          "wetRaces": 1,
+          "wetLaps": 10,
+          "stints": 18,
+          "qualifying": 22,
+          "races": 21,
+          "overtakes": 35
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "colapinto": {
+        "driverId": "colapinto",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 76,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 79,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 82,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 75,
+            "basis": "Insufficient 2025 wet running; neutral estimate used",
+            "confidence": "none",
+            "estimated": true
+          },
+          "tyreManagement": {
+            "value": 89,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "medium",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 75,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "low",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 78,
+          "racecraft": 83,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "strategist",
+        "raw": {
+          "teammatePaceGapPct": -0.056522841454464956,
+          "fieldPaceGapPct": 2.262546508307366,
+          "teammateQualiGapPct": 0.568918556343455,
+          "fieldQualiGapPct": 2.246211869804334,
+          "consistencyMadPct": 0.7785862925347611,
+          "degradationSlopeSPerLap": -0.0047399165988177856,
+          "teammateSlopeDeltaSPerLap": -0.01936529286103045,
+          "wetGapPct": null,
+          "wetDeltaPct": null,
+          "overtakesPerRace": 1.2352941176470589,
+          "overtakeOpportunityRate": 0.08000609570252971
+        },
+        "samples": {
+          "dryRaces": 16,
+          "dryLaps": 860,
+          "wetRaces": 0,
+          "wetLaps": 0,
+          "stints": 16,
+          "qualifying": 18,
+          "races": 17,
+          "overtakes": 21
+        },
+        "methodologyId": "apex-estimated-2025"
+      },
+      "doohan": {
+        "driverId": "doohan",
+        "label": "APEX LAB — Estimated Driver Rating",
+        "ratings": {
+          "qualifying": {
+            "value": 78,
+            "basis": "Estimated from 2025 dry qualifying head-to-head and field gap",
+            "confidence": "low",
+            "estimated": false
+          },
+          "racePace": {
+            "value": 77,
+            "basis": "Estimated from 2025 dry race clean-lap pace vs teammate and field",
+            "confidence": "low",
+            "estimated": false
+          },
+          "consistency": {
+            "value": 91,
+            "basis": "Estimated from within-race clean-lap median absolute deviation",
+            "confidence": "low",
+            "estimated": false
+          },
+          "wetSkill": {
+            "value": 75,
+            "basis": "Insufficient 2025 wet running; neutral estimate used",
+            "confidence": "none",
+            "estimated": true
+          },
+          "tyreManagement": {
+            "value": 84,
+            "basis": "Estimated from dry-stint lap-time degradation slope",
+            "confidence": "low",
+            "estimated": false
+          },
+          "overtaking": {
+            "value": 82,
+            "basis": "Estimated from counted on-track position gains (pit/SC excluded)",
+            "confidence": "none",
+            "estimated": false
+          }
+        },
+        "modelExtras": {
+          "defending": 86,
+          "racecraft": 86,
+          "note": "Defending and racecraft are model-derived engine inputs, not displayed as official ratings."
+        },
+        "archetype": "rookie",
+        "raw": {
+          "teammatePaceGapPct": 0.42791679501408275,
+          "fieldPaceGapPct": 1.7740543856224422,
+          "teammateQualiGapPct": 0.7405266471481342,
+          "fieldQualiGapPct": 1.7239199831666554,
+          "consistencyMadPct": 0.5338220569019834,
+          "degradationSlopeSPerLap": 0.019133089320018906,
+          "teammateSlopeDeltaSPerLap": -0.019112516476611986,
+          "wetGapPct": null,
+          "wetDeltaPct": null,
+          "overtakesPerRace": 2.25,
+          "overtakeOpportunityRate": 0.15517241379310345
+        },
+        "samples": {
+          "dryRaces": 4,
+          "dryLaps": 190,
+          "wetRaces": 0,
+          "wetLaps": 0,
+          "stints": 4,
+          "qualifying": 5,
+          "races": 4,
+          "overtakes": 9
+        },
+        "methodologyId": "apex-estimated-2025"
+      }
+    }
+  }
+}
