@@ -2,7 +2,7 @@
 
 纯前端的 F1 策略沙盒：用 2025 赛季真实车手与赛道数据，做可复现的比赛模拟和 What If 对照实验。
 
-线上版本：https://apex-lab-o2vxerxn8kg.qoder.zone
+构建产物是纯静态文件，`npm run build` 后可直接部署到任意静态托管。
 
 ## 功能
 
