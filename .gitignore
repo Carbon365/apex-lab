@@ -8,5 +8,8 @@ shots/
 qa-*/
 *.png.tmp
 
+# Raw OpenF1 session dumps (CC BY-NC-SA; the app only bundles derived metrics)
+scripts/f1data/raw/
+
 # Qoder Sites descriptor (contains project/site IDs)
 *.qoder.site
